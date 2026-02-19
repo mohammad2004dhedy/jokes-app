@@ -1,0 +1,36 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+a {
+  font-weight: 500;
+  color: #ffffff;
+  text-decoration: none;
+  position: relative;
+  transition: 500ms;
+}
+a::before{
+  content: "";
+  width: 20px;
+  height: 2px;
+  background:orangered;
+  position: absolute;
+  bottom:-3px;
+  left:-22px;
+  transition: 300ms;
+  opacity:0;
+}
+a:hover {
+  color: orangered;
+}
+a:hover::before {
+  opacity:1;
+  left: 0;
+}
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:#333;
+}

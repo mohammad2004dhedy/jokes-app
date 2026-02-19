@@ -1,0 +1,108 @@
+.form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:#444;
+    margin:50px auto 0;
+    flex-wrap: wrap;
+    gap:10px;
+    padding:10px;
+    width: fit-content;
+}
+select {
+  padding: 10px 14px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #555;
+  background-color: #222;
+  color: #fff;
+  outline: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+select:hover {
+    border-color: orangered;
+}
+select:focus {
+    border-color: orangered;
+    box-shadow: 0 0 0 2px rgba(255, 69, 0, 0.3);
+}
+.select_wrapper {
+  position: relative;
+  display: inline-block;
+}
+.select_wrapper::after {
+  content: "▼";
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: orangered;
+  font-size: 12px;
+}
+.form input[type=text]{
+border:solid 2px gray;
+outline: none;
+background:#222;
+color:chocolate;
+padding:8px;
+transition:400ms;
+}
+.form input[type="text"]:hover{
+border-color:chocolate;
+}
+.form input[type="text"]:focus{
+border-color:orangered;
+}
+.form button {
+  outline: none;
+  background: transparent;
+  border-radius: 5px;
+  position: relative;
+  overflow: hidden;
+  border: solid 2px chocolate;
+  width: 120px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.form button span {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: chocolate;
+  font-weight: bold;
+  font-variant: small-caps;
+  transition: transform 0.4s ease;
+  z-index: 2;
+}
+
+.form button::before {
+  content: "laugh";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: chocolate;
+  color: white;
+  font-weight: bold;
+  font-variant: small-caps;
+  transform: translateX(-100%);
+  transition: transform 0.4s ease;
+  z-index: 1;
+}
+
+.form button:hover span {
+  transform: translateX(100%);
+}
+
+.form button:hover::before {
+  transform: translateX(0);
+}
